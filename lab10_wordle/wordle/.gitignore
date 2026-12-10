@@ -1,0 +1,5 @@
+*.o
+wordle
+tests
+scores.txt
+test_*.tmp
